@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840" role="img" aria-labelledby="title desc"><title id="title">상황별 편집형 도식 설계 예시 4종</title><desc id="desc">가는 이중 꺾쇠, 겹친 리본, 예외 복귀 흐름, 승인 판단 도식. 모두 가상 예시입니다.</desc>
+<rect x="0" y="0" width="1200" height="840" rx="0" fill="#F2F6FA" stroke="none"/>
+<text x="44" y="49" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="19" font-weight="700" fill="#3D648C">SLIDE MASTER  /  도식 미리보기</text>
+<text x="44" y="100" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="39" font-weight="700" fill="#142B49">순서를 보여줄까, 판단을 보여줄까?</text>
+<g id="flow-double-chevron"><rect x="44" y="130" width="544" height="306" rx="22" fill="#FFFFFF" stroke="#D3DEEA"/><text x="68" y="166" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="18" font-weight="700" fill="#3D648C">01  /  임원 보고</text><text x="68" y="208" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="31" font-weight="700" fill="#142B49">가는 이중 꺾쇠</text><text x="68" y="243" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="19" font-weight="400" fill="#435B75">번호가 먼저 읽혀야 하는 짧은 보고</text>
+<circle cx="144" cy="314" r="31" fill="#183656"/>
+<text x="144" y="324" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">01</text>
+<text x="144" y="372" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="22" font-weight="700" fill="#142B49" text-anchor="middle">준비</text>
+<path d="M217,303l11,11 -11,11" stroke="#89A4C0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M231,303l11,11 -11,11" stroke="#35638F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="316" cy="314" r="31" fill="#183656"/>
+<text x="316" y="324" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">02</text>
+<text x="316" y="372" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="22" font-weight="700" fill="#142B49" text-anchor="middle">실행</text>
+<path d="M389,303l11,11 -11,11" stroke="#89A4C0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M403,303l11,11 -11,11" stroke="#35638F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="488" cy="314" r="31" fill="#183656"/>
+<text x="488" y="324" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">03</text>
+<text x="488" y="372" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="22" font-weight="700" fill="#142B49" text-anchor="middle">확인</text>
+</g>
+<g id="flow-ribbon"><rect x="612" y="130" width="544" height="306" rx="22" fill="#FFFFFF" stroke="#D3DEEA"/><text x="636" y="166" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="18" font-weight="700" fill="#3D648C">02  /  연속 흐름</text><text x="636" y="208" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="31" font-weight="700" fill="#142B49">겹친 리본</text><text x="636" y="243" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="19" font-weight="400" fill="#435B75">순서의 연속성을 조금 더 강조할 때</text>
+<circle cx="712" cy="314" r="31" fill="#183656"/>
+<text x="712" y="324" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">01</text>
+<text x="712" y="372" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="22" font-weight="700" fill="#142B49" text-anchor="middle">준비</text>
+<polygon points="775,301 791,301 808,314 791,327 775,327 792,314" fill="#BECFE1"/>
+<polygon points="788,301 804,301 821,314 804,327 788,327 805,314" fill="#6C92B7"/>
+<circle cx="884" cy="314" r="31" fill="#183656"/>
+<text x="884" y="324" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">02</text>
+<text x="884" y="372" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="22" font-weight="700" fill="#142B49" text-anchor="middle">실행</text>
+<polygon points="947,301 963,301 980,314 963,327 947,327 964,314" fill="#BECFE1"/>
+<polygon points="960,301 976,301 993,314 976,327 960,327 977,314" fill="#6C92B7"/>
+<circle cx="1056" cy="314" r="31" fill="#183656"/>
+<text x="1056" y="324" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">03</text>
+<text x="1056" y="372" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="22" font-weight="700" fill="#142B49" text-anchor="middle">확인</text>
+</g>
+<g id="exception-return"><rect x="44" y="460" width="544" height="306" rx="22" fill="#FFFFFF" stroke="#D3DEEA"/><text x="68" y="496" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="18" font-weight="700" fill="#3D648C">03  /  예외 처리</text><text x="68" y="538" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="31" font-weight="700" fill="#142B49">일반 경로와 복귀 경로</text><text x="68" y="573" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="19" font-weight="400" fill="#435B75">조건과 인계 지점을 보여줄 때</text>
+<rect x="70" y="625" width="94" height="44" rx="9" fill="#E5EDF6" stroke="none"/>
+<text x="117" y="654" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="20" font-weight="700" fill="#183656" text-anchor="middle">접수</text>
+<polygon points="280,614 336,647 280,680 224,647" fill="#E5EDF6"/>
+<text x="280" y="654" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="20" font-weight="700" fill="#183656" text-anchor="middle">확인</text>
+<rect x="431" y="625" width="130" height="44" rx="9" fill="#E5EDF6" stroke="none"/>
+<text x="496" y="654" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="20" font-weight="700" fill="#183656" text-anchor="middle">일반 처리</text>
+<path d="M164,647H215m-7,-6 7,6 -7,6 M336,647H423m-7,-6 7,6 -7,6" stroke="#597B9C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="373" y="635" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="16" font-weight="400" fill="#435B75">정상</text>
+<rect x="290" y="695" width="124" height="40" rx="9" fill="#D6E6F6" stroke="none"/>
+<text x="352" y="722" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="20" font-weight="700" fill="#183656" text-anchor="middle">정보 보완</text>
+<path d="M280,680V715H290 M414,715H496V675m-6,7 6,-7 6,7" stroke="#4477A4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<text x="231" y="713" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="16" font-weight="400" fill="#435B75">누락</text>
+</g>
+<g id="decision-evidence"><rect x="612" y="460" width="544" height="306" rx="22" fill="#FFFFFF" stroke="#D3DEEA"/><text x="636" y="496" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="18" font-weight="700" fill="#3D648C">04  /  의사결정</text><text x="636" y="538" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="31" font-weight="700" fill="#142B49">승인 요청과 조건</text><text x="636" y="573" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="19" font-weight="400" fill="#435B75">결론과 검증 기준을 한눈에 짝지을 때</text>
+<rect x="638" y="602" width="493" height="38" rx="8" fill="#D6E6F6" stroke="none"/>
+<text x="657" y="628" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="19" font-weight="700" fill="#315C84">결정</text>
+<text x="764" y="628" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="21" font-weight="700" fill="#142B49">소규모 시범 승인</text>
+<rect x="638" y="646" width="493" height="38" rx="8" fill="#F0F4F8" stroke="none"/>
+<text x="657" y="672" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="19" font-weight="700" fill="#315C84">근거</text>
+<text x="764" y="672" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="21" font-weight="400" fill="#142B49">운영 부담이 낮음</text>
+<rect x="638" y="690" width="493" height="38" rx="8" fill="#F0F4F8" stroke="none"/>
+<text x="657" y="716" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="19" font-weight="700" fill="#315C84">조건</text>
+<text x="764" y="716" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="21" font-weight="400" fill="#142B49">검증 기준 사전 합의</text>
+</g>
+<text x="44" y="810" font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="19" font-weight="400" fill="#435B75">가상 예시 · 원본 SVG 참조용 · 실제 PPT 적용 시 편집성과 표시를 다시 확인</text>
+</svg>
