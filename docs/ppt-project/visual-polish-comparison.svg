@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1080" viewBox="0 0 960 1080" role="img" aria-labelledby="title desc">
+<title id="title">Slide Master 디자인 전후 비교</title><desc id="desc">같은 문구로 만든 두 가지 예시: 짧은 핵심 메시지와 세 단계 업무 흐름.</desc>
+<style>text{font-family:'Noto Sans CJK KR','Malgun Gothic',sans-serif;fill:#132744}.label{font-weight:700;fill:#214f9b}.step{font-weight:700}.muted{fill:#52637d}</style>
+<rect width="960" height="1080" fill="#eef2f8"/>
+<text x="48" y="55" font-size="27" font-weight="700">글은 그대로, 크기와 배치만 바꾸기</text>
+<text x="48" y="87" font-size="15" class="muted">가상의 서비스 예시 · 실제 고객 정보나 회사 자료 없음</text>
+<g transform="translate(48 115)">
+<text x="0" y="20" font-size="18" class="label">01  핵심 메시지 · 개선 전</text>
+<rect x="0" y="40" width="414" height="233" rx="6" fill="#fff"/>
+<text x="29" y="98" font-size="20">상담 정보를 현장까지 연결합니다.</text>
+<text x="29" y="132" font-size="13" class="muted">방문 전에 필요한 정보를 먼저 확인합니다.</text>
+</g>
+<g transform="translate(498 115)">
+<text x="0" y="20" font-size="18" class="label">01  핵심 메시지 · 개선 후</text>
+<rect x="0" y="40" width="414" height="233" rx="6" fill="#fff"/>
+<path d="M30 100h36" stroke="#2864c4" stroke-width="4"/>
+<text x="30" y="138" font-size="27" font-weight="700">상담 정보를 현장까지</text>
+<text x="30" y="173" font-size="27" font-weight="700">연결합니다.</text>
+<text x="30" y="215" font-size="16" class="muted">방문 전에 필요한 정보를 먼저 확인합니다.</text>
+</g>
+<text x="48" y="427" font-size="15" class="muted">제목·본문을 위에만 붙이지 않고, 한 덩어리로 잡아 화면의 중심을 만듭니다.</text>
+<g transform="translate(48 467)">
+<text x="0" y="20" font-size="18" class="label">02  업무 흐름 · 개선 전</text>
+<rect x="0" y="40" width="414" height="233" rx="6" fill="#fff"/>
+<text x="26" y="91" font-size="19">고객 문의는 이렇게 이어집니다</text>
+<g fill="#fff" stroke="#c8d4e5"><rect x="26" y="114" width="108" height="42" rx="5"/><rect x="149" y="114" width="108" height="42" rx="5"/><rect x="272" y="114" width="108" height="42" rx="5"/></g>
+<g text-anchor="middle" font-size="13"><text x="80" y="140">문의 접수</text><text x="203" y="140">내용 정리</text><text x="326" y="140">현장 확인</text></g>
+</g>
+<g transform="translate(498 467)">
+<text x="0" y="20" font-size="18" class="label">02  업무 흐름 · 개선 후</text>
+<rect x="0" y="40" width="414" height="233" rx="6" fill="#fff"/>
+<text x="27" y="93" font-size="22" font-weight="700">고객 문의는 이렇게 이어집니다</text>
+<path d="M71 160H343" stroke="#9ab4db" stroke-width="2"/>
+<circle cx="71" cy="160" r="7" fill="#2864c4"/><circle cx="207" cy="160" r="7" fill="#2864c4"/><circle cx="343" cy="160" r="7" fill="#2864c4"/>
+<g text-anchor="middle" font-size="18" class="step"><text x="71" y="207">문의 접수</text><text x="207" y="207">내용 정리</text><text x="343" y="207">현장 확인</text></g>
+</g>
+<text x="48" y="779" font-size="15" class="muted">같은 세 단계의 관계를 가는 연결선과 한 가지 강조색으로 보여줍니다.</text>
+<rect x="48" y="826" width="864" height="179" rx="12" fill="#dde9fa"/>
+<text x="76" y="873" font-size="21" font-weight="700">갤럭시에서 확대 없이 확인할 것</text>
+<text x="76" y="913" font-size="16">① 핵심 메시지가 먼저 보이나요?</text>
+<text x="76" y="945" font-size="16">② 아래만 휑하거나 한쪽으로 쏠려 보이지 않나요?</text>
+<text x="76" y="977" font-size="16">③ 도식의 순서와 글씨가 바로 읽히나요?</text>
+</svg>
