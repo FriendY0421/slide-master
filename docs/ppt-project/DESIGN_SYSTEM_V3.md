@@ -83,6 +83,8 @@ After template + production preset lock and any needed research, show the full s
 Each row must contain:
 `slide number | title | core message | key content | visual/layout plan`
 
+Select visuals in two steps within the existing approval flow. The first full preview shows what every page says and one recommended visual treatment. After the user agrees with the content, show actual thumbnails or references for the pages where a choice matters, drawing from the [20 diagram examples](DIAGRAM_PATTERNS.md) and the approved template. Offer a clearly recommended option and at most one or two distinct alternatives, including a well-matched photo or no image when appropriate. Let “use the recommendations” confirm them in one reply; record resolved choices in the final approved plan before producing the deck.
+
 The user may modify, delete, add, reorder, or change the requested slide count. After any modification, show the updated full plan again. Only the explicitly approved current version may generate `storyline_approval.json` and permit PPT production.
 
 ## 8. QA acceptance
