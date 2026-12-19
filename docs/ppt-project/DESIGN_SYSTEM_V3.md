@@ -145,3 +145,10 @@ Primary references: [Duarte on current reality versus possibility](https://www.d
 ### Reference asset intake
 
 Keep canonical workflow and visual selection instructions here. A user's private reference library may store mutable or larger assets without adding them to the public repository. Maintain one index of the source URL, author, date checked, licence or permission, attribution text, category and pending/approved status. Prefer links for publicly viewable examples with unconfirmed reuse rights. Copy only self-authored/authorized materials or assets whose reuse terms are confirmed for the intended use; keep attribution intact and distinguish embedded third-party media. Do not move or expose private company originals. Check for duplicates before adding. Existing approval, consent, and PowerPoint visual review remain in force.
+
+### Regression checklist from actual output review
+
+- Check each section/header band in the exported PowerPoint image, not just the authored color values. A master fill may survive a local recolor; verify legible foreground/background contrast after reopening.
+- Check footers at normal scale and at a mobile-sized render. Labels, source text and the current/total marker must not touch or cross master/footer rules. Verify an actual first/last count once numbering is enabled.
+- For Korean PDFs, render the pages with the final font and inspect punctuation as well as Hangul. If the font lacks a glyph, use a supported equivalent (or an approved embedded font) and verify the exported file and its link annotations, not only the source text.
+- Record each material failure, its fix and evidence in the existing project handoff. Add a small reproducible fixture or targeted verification when practical. A rerender is required after changes; document manual, mobile and other-host checks separately instead of claiming a blanket pass.
