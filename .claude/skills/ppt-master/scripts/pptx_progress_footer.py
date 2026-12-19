@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import posixpath
+import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from zipfile import ZipFile
@@ -24,9 +25,12 @@ def rect(shape):
  a,b=t.find("a:off",NS),t.find("a:ext",NS)
  if a is None or b is None:return None
  return (int(a.attrib["x"]),int(a.attrib["y"]),int(b.attrib["cx"]),int(b.attrib["cy"]))
-def insert(source,dest,replace_legacy=False,light_pages=()):
+def insert(source,dest,replace_legacy=False,light_pages=(),legacy_counters=()):
  if source.resolve()==dest.resolve() or dest.exists():
   raise ValueError("Select a different, nonexistent output file")
+ explicit=dict(legacy_counters)
+ if len(explicit)!=len(legacy_counters) or (explicit and replace_legacy):
+  raise ValueError('Use unique explicit legacy counters or legacy auto-match, not both')
  old=hashlib.sha256(source.read_bytes()).hexdigest()
  with ZipFile(source) as zin:
   pres=ET.fromstring(zin.read("ppt/presentation.xml"))
@@ -34,6 +38,8 @@ def insert(source,dest,replace_legacy=False,light_pages=()):
   targets={r.get("Id"):r.get("Target") for r in rels if (r.get("Type") or "").endswith("/slide") and r.get("TargetMode")!="External"}
   paths=[posixpath.normpath(posixpath.join("ppt",targets[x.attrib[Q("r:id")]])) for x in pres.findall("p:sldIdLst/p:sldId",NS)]
   if len(set(paths))!=len(paths) or any(not p.startswith("ppt/slides/") for p in paths):raise ValueError("Unexpected slide path set")
+  missing=set(explicit)-{posixpath.basename(p) for p in paths}
+  if missing:raise ValueError('Explicit legacy counter names a slide not in the presentation')
   roots=[(p,ET.fromstring(zin.read(p))) for p in paths]
   visible=sum(r.get("show") not in ("0","false") for _,r in roots)
   if not visible:raise ValueError("No visible slides")
@@ -48,13 +54,19 @@ def insert(source,dest,replace_legacy=False,light_pages=()):
    n+=shown
    st=r.find("p:cSld/p:spTree",NS)
    if st is None:raise ValueError(f"No shape tree: {path}")
+   desired=explicit.get(posixpath.basename(path))
+   exact=[]
    remove=[]
    for s in st.findall("p:sp",NS):
     cp=s.find("p:nvSpPr/p:cNvPr",NS)
     if cp is not None and cp.get("name")==MARK:remove.append(s); continue
     q=rect(s); t=text(s).strip()
-    if (replace_legacy and shown and q and q[0]>=sw*.90 and q[1]>=sh*.93
-        and q[2]<=sw*.05 and t in {str(n),str(n).zfill(2)}):remove.append(s);previous+=1
+    if not (q and q[0]>=sw*.90 and q[1]>=sh*.93 and q[2]<=sw*.05):continue
+    if desired is not None and cp is not None and (cp.get('id'),t)==desired:exact.append(s)
+    elif replace_legacy and shown and t in {str(n),str(n).zfill(2)}:exact.append(s)
+   if (desired is not None and len(exact)!=1) or len(exact)>1:
+    raise ValueError(f'Legacy counter not uniquely identified: {path}')
+   remove.extend(exact);previous+=len(exact)
    if not shown and not remove:continue
    for s in remove:st.remove(s)
    if shown:
@@ -77,10 +89,17 @@ def insert(source,dest,replace_legacy=False,light_pages=()):
  assert seen==[f"{j}/{visible}" for j in range(1,visible+1)]
  assert old==hashlib.sha256(source.read_bytes()).hexdigest()
  return visible,previous
+def counter_arg(value):
+ m=re.fullmatch(r'(slide[0-9]+\.xml):([1-9][0-9]*)=([0-9]+)',value)
+ if m is None:raise argparse.ArgumentTypeError('Expected slide4.xml:17=04')
+ slide,shape,label=m.groups()
+ return slide,(shape,label)
+
 if __name__=="__main__":
  parser=argparse.ArgumentParser(description=__doc__)
  parser.add_argument("source",type=Path);parser.add_argument("output",type=Path)
  parser.add_argument("--replace-legacy-counters",action="store_true",help="For known masters with simple numeric bottom-right slide labels only")
  parser.add_argument('--light-on-slide',type=int,action='append',default=[],help='Visible page with a dark footer background; repeat as needed')
- a=parser.parse_args(); n,k=insert(a.source,a.output,a.replace_legacy_counters,a.light_on_slide)
+ parser.add_argument('--legacy-counter',type=counter_arg,action='append',default=[],help='Exact slide part, shape ID and old label (e.g. slide4.xml:17=04); repeat as needed')
+ a=parser.parse_args(); n,k=insert(a.source,a.output,a.replace_legacy_counters,a.light_on_slide,a.legacy_counter)
  print(f"Verified {n} editable footers; {k} legacy counters replaced; source unchanged.")
