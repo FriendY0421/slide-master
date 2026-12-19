@@ -87,6 +87,19 @@ Select visuals in two steps within the existing approval flow. The first full pr
 
 The user may modify, delete, add, reorder, or change the requested slide count. After any modification, show the updated full plan again. Only the explicitly approved current version may generate `storyline_approval.json` and permit PPT production.
 
+### 운영 체크리스트 (아로 · 코덱스 · 헤르메스 공통)
+
+| 단계 | 놓치지 않을 기준 |
+| --- | --- |
+| 구성 먼저 | 목적·청중과 쪽별 제목·핵심 문구·추천 시각 자료·글꼴을 먼저 제시. 고정 회사 양식, 원문과 수치, 발표용과 배포용을 구분. |
+| 선택은 중요한 곳만 | 메시지나 인상이 달라지는 장만 실제 미리보기 1–3개. 기존 SVG·갤러리를 먼저 쓰고 부분 비교로 충분하면 그 부분만 보여준다. 각 디자인은 기본값으로 고정하지 않는다. 내용과 최종 구성 승인 후에만 새 PPT 제작. |
+| 기본기부터 | 한 장의 핵심, 읽는 순서, 정렬·행간·상하좌우 여백·대비·글꼴 통일을 먼저 맞춘다. 글이 적은 장은 번호와 핵심 문구를 키우고 묶음의 위치로 균형을 잡는다. 밀도가 필요한 회사 보고는 정보를 버리거나 임의로 재배치하지 않는다. |
+| 시각 자료 선택 | 차이가 드러나는 비교, 순서도, 예외·복귀, 증거 차트 등에는 편집형 도식을 적극 사용한다. 사진은 맥락이나 증거가 될 때, 아이콘·이모지는 의미를 빨리 읽히게 할 때만 쓴다. 같은 의미·색·선 굵기를 유지하고 기호만으로 뜻을 전달하지 않는다. |
+| 참고와 축적 | Microsoft 공식 기본기·접근성 지침과 공개 우수 사례를 비교해 읽히는 원칙을 추린다. 유튜브나 GitHub 인기도만으로 채택하지 않는다. 외부 사용 조건이 불명확하면 링크만 보관하고, 기존 자료 보관함에 쓰임·미리보기·출처·사용 조건을 누적한다. |
+| 끝까지 검수 | 실제 내보낸 PPT를 다시 열어 편집성, 전체 문맥, 페이지 번호, 잘림·겹침·대비를 확인. 공용 자료는 읽기 순서·그림 설명도 확인하고, 모바일/PDF는 깨짐과 링크를 별도 확인한다. 기존 GitHub 인계 한 곳에 검증 근거와 미검증 범위를 남긴다. 작업이 길어도 중요한 결과나 막힘만 짧게 채팅으로 전달한다. |
+
+[Microsoft PowerPoint 기본 작업](https://support.microsoft.com/en-us/powerpoint/basic-tasks-for-creating-a-powerpoint-presentation) · [읽기 편한 발표자료 지침](https://support.microsoft.com/en-us/powerpoint/tips-for-creating-and-delivering-an-effective-presentation) · [상황별 도식 미리보기](diagram-selection-examples.svg)
+
 ## 8. QA acceptance
 
 The final deck must pass both machine and visual checks:
