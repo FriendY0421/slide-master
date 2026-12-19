@@ -1,5 +1,14 @@
 # Latest project handoff
 
+## Current review — visual polish and actual-size readability
+
+- **Status:** Design guidance draft saved on `review/visual-polish-20261219`; default branch and shipped picker unchanged.
+- **Change:** [Design System V3 §9](../ppt-project/DESIGN_SYSTEM_V3.md#9-visual-polish-pass-readable-at-actual-viewing-size) distinguishes report and projection sizes, gives sparse slides one strong focal point, limits decorative imagery, requires true interior previews with the full catalog accessible, and adds actual PowerPoint and mobile-size review. All preview, selection, font and permission gates remain.
+- **Version / evidence:** Guidance commit `e0da2ec195931e27b046fc20d75704b491d741c2`. An existing authorized, editable test export was measured read-only and contained passages below the intended body size. No original deck, private asset or link is included here.
+- **Next / unverified:** Compare approved before/after samples of a sparse and a content slide, check PowerPoint export and mobile-sized rendering, then check whether a fresh Hermes session follows the source without asking it to modify a deck in parallel. No independent handset test, picker runtime change, default-branch merge, or deployment has occurred.
+
+---
+
 Updated checkpoint: 2026-08-30 22:30 KST
 
 ## NEWEST CHECKPOINT — SLIDE DESIGN SYSTEM V3 / RECOGNIZED-SOURCE QUALITY GATE
