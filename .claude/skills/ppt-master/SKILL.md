@@ -777,6 +777,8 @@ The Step 6 live-preview server is already running — pass its actual URL from t
 Canonical three-command pipeline (this step is the workflow authority;
 `references/shared-standards.md` §5 points here):
 
+**Authored slide progress (new original decks only, including cover).** When creating the page SVGs, reserve one unobstructed editable bottom-right text element per slide with `data-slide-progress="true"` and initial text `0/0`. Use the approved template footer slot where one exists; do not add a second counter. Choose foreground contrast and geometry against the actual background. After finalizing the page order, run `python3 ${SKILL_DIR}/scripts/svg_progress.py <project_path>` before final visual preview and run it again after any order or count change. Before Step 7.3, run the same command with `--check`. This fills only the marked source text; it does not invent new objects during export. Do not run on exact-copy/ownership-restricted layouts with an approved exception, existing decks, or diagnostic SVG sources. SVG pages in the normal export are visible; if the PPTX is later reordered or a page is hidden, regenerate on a separate copy with the PPTX footer workflow and reopen it. Keep all template/storyline gates.
+
 **Step 7.1** — Split speaker notes (only when `notes/total.md` exists — skipped on the default no-notes path):
 ```bash
 python3 ${SKILL_DIR}/scripts/total_md_split.py <project_path>
