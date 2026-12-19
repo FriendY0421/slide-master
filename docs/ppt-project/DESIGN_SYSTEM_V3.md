@@ -126,3 +126,22 @@ Reference examples, used for principles rather than copied assets: [Microsoft Po
 ### Slide progress: current / total
 
 Default for every slide in a new presentation, including cover, section and closing slides: show an unobtrusive, legible `current/total` marker in a consistent footer slot (normally bottom-right), for example `6/10`. Use ordinary digits with no zero padding; the slot must still fit three-digit slide counts, or use a compatible master footer placement. The marker counts visible slides in their final presentation order, including visible appendices; hidden slides outside that sequence do not change the displayed total. Do not depend on a manually typed total from the approved outline. After additions, deletions, hiding, or reordering, regenerate from the final sequence, then verify the first and last slide and all counts in the actual reopened/exported deck. Keep the marker editable and separate from decorative footer lines. If an expressly fixed company or exact-copy layout prohibits a marker, flag the exception before changing that layout or omitting the marker.
+
+## 10. Story structure by audience and outcome
+
+Decide what the audience should understand, feel, or do after the last page. Use that one through-line to test every slide. Start with the shortest structure that serves the goal rather than using one opening for every audience.
+
+| Purpose | Recommended sequence | Appropriate evidence |
+|---|---|---|
+| Executive decision | Requested decision → why now → evidence and options → recommendation, risks and owner/date | A numeric exhibit or honest comparison with a concrete ask |
+| Persuasion | Shared current reality → better possible state → contrast and proof → feasible first action | Show current and proposed service separately; don't imply proof before a pilot |
+| Empathy or training | Familiar situation → point of friction → better response → practice or takeaway | A documented example or a clearly labelled hypothetical scenario |
+| Detailed report | Summary → scope/method → findings → exceptions and next actions → detail or appendix | Preserve required facts, exact values, source, and dates; dense company pages are not automatically errors |
+
+Write slide titles as meaningful sentences where practical; the focal exhibit should demonstrate that sentence. Use different page densities deliberately: create a pause before the pivotal contrast or decision and a detailed page when the reader actually needs it. Related lines should sit closer than unrelated groups. The V3 body line-height range is a starting point, not a universal law; preserve fixed forms, avoid squeezing text to fit, and check the exported slide on the intended display. Avoid clipping and arbitrary horizontal stretch. A well-composed infographic may inspire composition and lighting, but do not flatten editable text, editable diagrams, tables or figures into a full-slide image by default. Photo-only elements can remain separate editable image objects; the layout preview is not the delivered authoring source.
+
+Primary references: [Duarte on current reality versus possibility](https://www.duarte.com/blog/ultimate-guide-to-contrast/), [TED's through-line and storytelling guide](https://masterclass.ted.com/course-overview), [Penn State assertion–evidence](https://www.assertion-evidence.com/), and [Microsoft PowerPoint accessibility](https://support.microsoft.com/en-us/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities).
+
+### Reference asset intake
+
+Keep canonical workflow and visual selection instructions here. A user's private reference library may store mutable or larger assets without adding them to the public repository. Maintain one index of the source URL, author, date checked, licence or permission, attribution text, category and pending/approved status. Prefer links for publicly viewable examples with unconfirmed reuse rights. Copy only self-authored/authorized materials or assets whose reuse terms are confirmed for the intended use; keep attribution intact and distinguish embedded third-party media. Do not move or expose private company originals. Check for duplicates before adding. Existing approval, consent, and PowerPoint visual review remain in force.
