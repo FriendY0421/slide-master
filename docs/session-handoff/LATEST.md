@@ -1,5 +1,7 @@
 # Latest project handoff
 
+> **현재 작업을 이어갈 때 (2026-12-20 KST):** [검토 브랜치의 최신 인계 문서](https://github.com/FriendY0421/slide-master/blob/review/visual-polish-20261219/docs/session-handoff/LATEST.md)를 먼저 확인하세요. 현재 상태·검증 범위·다음 작업은 그 문서 한 곳에서 갱신합니다. 아래는 기본 브랜치의 과거 기록이며 검토 브랜치의 변경 사항을 운영에 반영했다는 뜻이 아닙니다.
+
 Updated checkpoint: 2026-08-30 22:30 KST
 
 ## NEWEST CHECKPOINT — SLIDE DESIGN SYSTEM V3 / RECOGNIZED-SOURCE QUALITY GATE
