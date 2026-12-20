@@ -1,5 +1,12 @@
 # Latest project handoff
 
+## 현재 상태와 다음 작업 · 2026-12-20 KST
+
+- **읽는 기준:** 이 검토 브랜치의 `LATEST.md`가 현재 검토 이력의 원본이다. 기본 브랜치의 예전 체크포인트, 외장 백업, 초안 PR은 최신 운영본을 증명하지 않는다. 이후 확인은 실제 브랜치·커밋, 실행 환경·버전, 결과물·검증 범위를 함께 대조한다.
+- **완료 · 3장 편집 시안:** 별도 편집 환경에서 3장을 재구성했다. 각각 26/33/42개의 개별 도형·텍스트 개체, 전체 장표 이미지 0개로 확인했고 몽타주 렌더를 생성했다. 원본과 기존 검토본은 바꾸지 않았다. 별도 PPTX 출력, Windows PowerPoint에서의 편집·저장·재열기, 실제 글꼴과 원본 유사도는 미검증이다. 비공개 결과물과 링크는 공개 저장소에 포함하지 않는다.
+- **확인 완료 · 11월 보관본 분류:** 2026-11-08 보관본은 0.4.5 / `0d66249` 기반의 합성 검토 샘플이다. 최종 PPTX 2장에 네이티브 도형 24개, 표 3개, 차트 1개가 남아 있으나 실제 원본은 포함돼 있지 않고 원본 비교 기록은 일부만 있다. [사진 복제 검토 PR #11](https://github.com/FriendY0421/slide-master/pull/11)과 [연결 PR #12](https://github.com/FriendY0421/slide-master/pull/12)는 초안 근거이며 현재 운영 검증으로 간주하지 않는다.
+- **다음 작업 · 미검증:** 현재 사용 경로와 설치 버전을 읽기 전용으로 식별하고, 기존 승인 범위의 격리 사본에서 대표 장표 한 장을 대상으로 원본 유사도 및 텍스트·도형·표의 편집과 저장·재열기를 확인한다. 실사용 성공본 식별 전에는 배포·병합·기존 파일 교체 없이 진행한다.
+
 ## Current review — visual polish and actual-size readability
 
 - **Status (2026-12-19 KST):** Review source `c7869cf5359d52599165fddab8acbf84ea022328` was verified in an isolated Codex Cloud checkout. Existing F1 acceptances cover the one-slide structured export and the hidden/reordered copy described below. Multi-slide normal export and fixed/replica route acceptance remain open. Keep the two uncommitted F1 entries in place and use an isolated copy for any later run.
