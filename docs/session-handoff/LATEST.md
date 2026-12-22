@@ -1,3 +1,33 @@
+Updated checkpoint: 2026-11-11 KST
+
+## Composition and image placement — source instructions connected
+
+User-authorized design refinement preserves current source/typography/template
+and approval standards. Planner and both SVG authoring paths now load
+`composition-planning.md` for content-led layout, existing-confirmation alternatives,
+subject-safe placement and final-scan review. Native routes retain their owners.
+Link/load-path, crop arithmetic and diff checks passed; actual PPT visual results
+and installed plugin uptake are not established. No release/install/merge/FAH
+change. Mobile and shared font registry work below remains preserved.
+
+History: [composition and image placement](../ai-history/2026-11-11-composition-image-placement.md).
+
+---
+
+# Latest PR14 workstream — standalone closeout / FAH deferred
+
+2026-11-08 KST. This branch remains the unmerged PR14 workstream, not accepted
+main/runtime authority. Same private plugin0.4.7 is officially saved and actually
+installed locally; detailed proofs retain their target/version boundaries.
+Latest human direction moves FAH integration to another Codex chat.
+Read [concept/workflow/history handoff](../ppt-project/ko/SLIDE_MASTER_FAH_HANDOFF_20261108.md),
+[bounded standalone closeout](../ppt-project/STANDALONE_CLOSEOUT_20261108.md), and
+[current acceptance](../ppt-project/REMAINING_ACCEPTANCE_20261108.md) first.
+Company/private artifacts stay outside GitHub. Earlier entries below are history;
+older font defaults do not override the user's task-specific company sizes.
+
+---
+
 # Latest project handoff
 
 > **현재 작업을 이어갈 때 (2026-12-20 KST):** [검토 브랜치의 최신 인계 문서](https://github.com/FriendY0421/slide-master/blob/review/visual-polish-20261219/docs/session-handoff/LATEST.md)를 먼저 확인하세요. 현재 상태·검증 범위·다음 작업은 그 문서 한 곳에서 갱신합니다. 아래는 기본 브랜치의 과거 기록이며 검토 브랜치의 변경 사항을 운영에 반영했다는 뜻이 아닙니다.
